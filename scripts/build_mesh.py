@@ -5,7 +5,7 @@ Build an airway lumen mesh from a YAML tree specification (no GUI required).
 This is the headless, reproducible entry point to the RespGeomLib engine: it
 loads a YAML spec, assembles the tree, merges the per-segment meshes, and
 optionally writes the result to disk (e.g. STL/PLY/VTP) for downstream
-analysis or CFD.
+analysis or CFD .
 
 Examples
 --------
